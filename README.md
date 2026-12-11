@@ -64,5 +64,95 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Birch Hill is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by multicoin-capital) and added to the network as a stub for full-pipeline profiling.
-- https://www.birchhill.io
+Birch Hill is an institutional digital asset infrastructure firm focused on on‑chain lending and tokenized asset markets. It builds credit networks for institutions operating on blockchain, offering on‑chain lending, asset tokenization, and a suite of financial services for digital assets.
+
+**Areas:** Company · Finance · Blockchain · Digital-Assets · Lending
+
+## Birch Hill on APIs.io
+
+Everything profiled for Birch Hill is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/birch-hill/](https://apis.io/providers/birch-hill/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Birch Hill API](https://apis.io/apis/birch-hill/birch-hill-api/) — Birch Hill provides on‑chain lending and tokenized asset market APIs as documented in their developer portal.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Birch Hill Domain Security](https://apis.io/security/birch-hill/birch-hill-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://birchhill.io)
+- [Documentation](https://docs.birchhill.io/)
+- [Getting started](https://docs.birchhill.io/vault-books/birch-hill-rwa-usdc/7.-onboarding-workflow)
+- [Privacy policy](https://birchhill.io/docs/Privacy%20Policy.pdf)
+
+## API Evangelist rating
+
+**Kin Score 9.9** — minimal · rubric 0.34.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 8.5 |
+
+**Agent readiness 6.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/birch-hill/](https://apis.io/providers/birch-hill/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Birch Hill: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/birch-hill/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
